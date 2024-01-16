@@ -167,11 +167,11 @@ void testSensorFailure() {
 }
 
 void testSolarCalculator() {
-  const LocalDateTime invalid = {2026, 2, 30, 12, 0, 0};
+  const LocalDateTime invalid = {2023, 2, 30, 12, 0, 0};
   const GeoLocation laPlata = {-34.9214f, -57.9544f, -180};
   assert(!SolarCalculator::calculate(invalid, laPlata).valid);
 
-  const LocalDateTime noon = {2026, 1, 15, 12, 0, 0};
+  const LocalDateTime noon = {2023, 1, 15, 12, 0, 0};
   const SolarCoordinates sun = SolarCalculator::calculate(noon, laPlata);
   assert(sun.valid);
   assert(sun.aboveHorizon);

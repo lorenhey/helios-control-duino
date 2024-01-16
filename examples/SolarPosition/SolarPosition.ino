@@ -6,7 +6,7 @@ void setup() {
   Serial.begin(115200);
 
   // Hora local y ubicación de La Plata, Argentina.
-  const LocalDateTime time = {2026, 1, 15, 12, 0, 0};
+  const LocalDateTime time = {2023, 1, 15, 12, 0, 0};
   const GeoLocation location = {-34.9214f, -57.9544f, -180};
   const SolarCoordinates sun = SolarCalculator::calculate(time, location);
 
